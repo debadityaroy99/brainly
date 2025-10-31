@@ -1,5 +1,7 @@
 import mongoose from "mongoose"
-mongoose.connect("mongodb+srv://debadityaroy99:tushar9roy@droy.bhfbr.mongodb.net/brainly")
+import { mongo_url } from "./config.js";
+
+mongoose.connect(mongo_url)
 
 const userschema=new mongoose.Schema({
     username:{type:String,required:true,unique:true},
